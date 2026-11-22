@@ -127,6 +127,17 @@
       "warn": "Uses the GPU: never together with FishSpeech (12 GB VRAM). Check nvidia-smi first: Immich ML, Jellyfin and big desktop apps (Unreal) also use VRAM. Only reachable on this PC (localhost). Testing only: MIT licence."
     },
     {
+      "name": "Speaches",
+      "group": "Tools · on demand",
+      "description": "Speech-to-text (Whisper, CPU): word timestamps",
+      "url": "http://localhost:8000/docs",
+      "icon": "speaches.svg",
+      "container": "speaches",
+      "check": "http://speaches:8000/health",
+      "ondemand": true,
+      "warn": "CPU only (no VRAM), so it may run next to Chatterbox. Uses about 1 GB RAM while a model is loaded (WSL has 8 GB). Only reachable on this PC (localhost:8000)."
+    },
+    {
       "name": "Proxy Manager",
       "group": "Admin",
       "description": "Nginx Proxy Manager: hosts & certificates",
