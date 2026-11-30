@@ -146,7 +146,7 @@
       "container": "copyparty",
       "check": "http://copyparty:3923/",
       "ondemand": true,
-      "warn": "Shares the PC folder E:\\Shared. Login required. The PC must stay awake during transfers.",
+      "warn": "Shares the PC folder E:\\DockerData\\copyparty. Login required. The PC must stay awake during transfers.",
       "stopWarn": "Uploads and downloads in progress are cut off (an upload resumes when you add the file again)."
     },
     {
