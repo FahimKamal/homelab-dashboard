@@ -138,6 +138,18 @@
       "warn": "CPU only (no VRAM), so it may run next to Chatterbox. Uses about 1 GB RAM while a model is loaded (WSL has 8 GB). Only reachable on this PC (localhost:8000)."
     },
     {
+      "name": "Files",
+      "group": "Tools · on demand",
+      "description": "Move big files to and from the PC (copyparty)",
+      "url": "https://files.{domain}",
+      "icon": "copyparty.svg",
+      "container": "copyparty",
+      "check": "http://copyparty:3923/",
+      "ondemand": true,
+      "warn": "Shares the PC folder E:\\Shared. Login required. The PC must stay awake during transfers.",
+      "stopWarn": "Uploads and downloads in progress are cut off (an upload resumes when you add the file again)."
+    },
+    {
       "name": "Proxy Manager",
       "group": "Admin",
       "description": "Nginx Proxy Manager: hosts & certificates",

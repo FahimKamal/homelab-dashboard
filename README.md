@@ -193,4 +193,4 @@ browser ──https──▶ Nginx Proxy Manager ──▶ dashboard:8080 (serve
 
 ## Credits
 App icons come from [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons). The logos are
-trademarks of their respective projects. The 8mb.local, imgcompress and home icons were made for this dashboard.
+trademarks of their respective projects. The 8mb.local, imgcompress, copyparty and home icons were made for this dashboard.
